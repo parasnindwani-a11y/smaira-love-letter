@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4e8df">
+<title>A letter for Smaira Babie 💌</title>
+<style>
+*{box-sizing:border-box}
+:root{--wine:#8e153d;--rose:#b66c7d;--ink:#513c3c;--paper:#fffdf9}
+body{margin:0;min-height:100vh;background:#eee1d8;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.page{min-height:100vh;max-width:760px;margin:auto;position:relative;overflow:hidden;
+ background:
+ radial-gradient(ellipse at 10% 5%,#b9a17a44 0 2px,transparent 3px),
+ radial-gradient(ellipse at 93% 22%,#9c8b6840 0 3px,transparent 4px),
+ linear-gradient(135deg,#e8d9cc,#fffaf3 45%,#e9d7ce);
+ box-shadow:0 0 45px #4d302522;padding:42px 22px 30px;display:flex;align-items:center;justify-content:center}
+.page:before,.page:after{content:"";position:absolute;width:260px;height:340px;pointer-events:none;opacity:.75;
+ background:
+ radial-gradient(ellipse at 50% 50%,#f8e7dc 0 8%,transparent 9%),
+ radial-gradient(ellipse at 35% 43%,#d8a0a0 0 10%,transparent 11%),
+ radial-gradient(ellipse at 65% 43%,#e8c5b5 0 10%,transparent 11%),
+ radial-gradient(ellipse at 50% 28%,#f3e7d8 0 10%,transparent 11%),
+ radial-gradient(ellipse at 50% 72%,#d9a6a3 0 10%,transparent 11%),
+ radial-gradient(ellipse at 50% 50%,#c6a477 0 3%,transparent 4%),
+ radial-gradient(ellipse at 18% 18%,#77805d 0 2%,transparent 3%),
+ radial-gradient(ellipse at 80% 80%,#78815d 0 2%,transparent 3%)}
+.page:before{top:-90px;left:-110px;transform:rotate(-25deg)}
+.page:after{bottom:-115px;right:-110px;transform:rotate(28deg)}
+.content{width:min(560px,100%);position:relative;z-index:1;text-align:center;padding:22px 14px 26px}
+.eyebrow{font:700 12px Arial,sans-serif;letter-spacing:5px;color:#98606b;text-transform:uppercase;margin-bottom:12px}
+h1{font-size:clamp(42px,10vw,72px);font-weight:400;font-style:italic;line-height:1.03;margin:0 0 36px;color:#4b3a3a}
+.envelope-wrap{margin:0 auto;width:min(440px,92%);height:250px;display:flex;align-items:center;justify-content:center;position:relative}
+.envelope{width:100%;height:205px;background:linear-gradient(145deg,#fffefa,#f5f0e9);position:relative;
+ box-shadow:0 18px 30px #5a3d3326;border:1px solid #e9e1d9}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,#e9e0d8 50%,transparent 50.5%),linear-gradient(-32deg,transparent 49.5%,#e9e0d8 50%,transparent 50.5%);opacity:.7}
+.envelope:after{content:"";position:absolute;left:0;right:0;top:0;margin:auto;width:0;height:0;border-left:220px solid transparent;border-right:220px solid transparent;border-top:120px solid #f8f5ef;filter:drop-shadow(0 2px 1px #d9cfc6)}
+.wax{position:absolute;z-index:2;top:78px;left:50%;transform:translateX(-50%);width:68px;height:68px;border-radius:48% 52% 47% 53%;
+ background:radial-gradient(circle at 35% 30%,#b64a61,#78112f 70%);border:4px solid #8b2741;box-shadow:0 4px 8px #4b172d55,inset 0 0 0 2px #b85d70;color:#e7a8b4;
+ display:grid;place-items:center;font-size:27px;font-style:italic}
+.script{font-style:italic;font-size:clamp(24px,5vw,32px);color:#a45d72;margin:25px 0 27px}
+button{border:0;border-radius:999px;background:var(--wine);color:#fff;padding:17px 38px;font:bold 16px Arial,sans-serif;
+ box-shadow:0 8px 18px #75102f38;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);background:#a11d4b}
+#letter{display:none;text-align:left;background:rgba(255,253,249,.96);padding:clamp(24px,5vw,42px);border:1px solid #eadbd2;
+ box-shadow:0 16px 45px #5a3d3324;animation:show .8s ease}
+@keyframes show{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+#letter h2{text-align:center;color:#8e153d;font-size:clamp(25px,6vw,34px);font-weight:400;margin:0 0 25px}
+#letter p{font-size:17px;line-height:1.85;margin:0 0 17px}
+.sign{font-size:20px;color:#8e153d;line-height:1.6;margin-top:25px}
+.heart{text-align:center;margin-top:20px;font-size:24px}
+@media(max-width:480px){.page{padding:30px 12px}.envelope-wrap{height:220px}.envelope{height:175px}.envelope:after{border-left-width:calc(min(220px,46vw));border-right-width:calc(min(220px,46vw));border-top-width:105px}.wax{top:66px}}
+</style>
+</head>
+<body>
+<main class="page">
+ <div class="content">
+  <section id="cover">
+   <div class="eyebrow">A LETTER FOR</div>
+   <h1>Smaira Babie 🧿🎀</h1>
+   <div class="envelope-wrap"><div class="envelope"></div><div class="wax">P</div></div>
+   <div class="script">with love, Someone special</div>
+   <button id="open" type="button">Open the letter</button>
+  </section>
+  <section id="letter">
+   <h2>My Dearest Smaira Babie, ❤️</h2>
+   <p>I don’t know how to explain how much you mean to me, but I’ll try. You are not just a part of my life; you are my favourite part of it. Your smile makes my day better, your voice gives me peace, and even the smallest moments with you become my favourite memories.</p>
+   <p>I know I’m not perfect. Sometimes I make mistakes, sometimes I annoy you, and sometimes I fail to express what I feel. But one thing I never want you to doubt is my love for you. I never want to lose the beautiful bond we share.</p>
+   <p>I want to be the person you can tell everything to, the person who makes you feel safe, loved and understood. I want to celebrate your happiest moments and hold your hand through the difficult ones.</p>
+   <p>If I could choose again, among millions of people, I would still choose you. Not just for today, not just for the beautiful moments, but for every tomorrow that life has waiting for us.</p>
+   <p>Please keep smiling, my princess. You deserve all the happiness in this world, and I hope I get to be one of the reasons behind that smile.</p>
+   <p>I love you more than words could ever explain. Always remember, you’re my favourite person. ❤️</p>
+   <div class="sign">Forever yours,<br><strong>Your Paras 🥹💕</strong></div>
+   <div class="heart">🧿 🎀 ❤️</div>
+  </section>
+ </div>
+</main>
+<script>
+document.getElementById('open').addEventListener('click',()=>{
+ document.getElementById('cover').style.display='none';
+ document.getElementById('letter').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
